@@ -1,0 +1,11 @@
+# Never commit data or model outputs (RSNA terms)
+*.dcm
+*.npy
+*.pt
+*.csv
+kaggle_out/
+results/
+data/
+__pycache__/
+.DS_Store
+venv/
